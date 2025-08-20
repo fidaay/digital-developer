@@ -93,10 +93,18 @@ Desarrollo (HMR):
 npm run dev
 ```
 
+```bash
+bun run dev
+```
+
 Build de producción:
 
 ```bash
 npm run build
+```
+
+```bash
+bun run build
 ```
 
 Previsualización del build:
@@ -105,10 +113,18 @@ Previsualización del build:
 npm run preview
 ```
 
+```bash
+bun run preview
+```
+
 Linting:
 
 ```bash
 npm run lint
+```
+
+```bash
+bun run lint
 ```
 
 ### Vista previa
@@ -192,7 +208,7 @@ export interface CartItem {
 ### Uso en desarrollo
 
 1. Instala dependencias
-2. Ejecuta `npm run dev` (o equivalente)
+2. Ejecuta `npm run dev` o `bun run dev`
 3. Abre `http://localhost:5173`
 4. Agrega productos y administra el carrito desde el ícono superior derecho
 
